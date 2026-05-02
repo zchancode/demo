@@ -1,0 +1,6 @@
+.gradle/
+build/
+*.class
+*.jar
+env/
+!gradle/wrapper/gradle-wrapper.properties
